@@ -1,0 +1,16 @@
+{
+  "name": "literature-search-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Boolean search for scholarly metadata with DOI deduplication and Chinese–English topic aliases.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "search-engine.js",
+  "scripts": {
+    "test": "node --test search.test.cjs",
+    "demo": "node example.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

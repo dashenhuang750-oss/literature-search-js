@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+data/
+work/
+*.csv
+*.jsonl
+*.pdf
+*.db
+*.sqlite*
+*.bib
